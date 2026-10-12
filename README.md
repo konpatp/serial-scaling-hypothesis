@@ -3,7 +3,7 @@
 A blog-post-style companion to *The Serial Scaling Hypothesis* by
 Liu, Preechakul, Kuwaranancharoen, and Bai ([arXiv:2507.12549](https://arxiv.org/abs/2507.12549)).
 
-**Live site:** https://serial-scaling-hypothesis.github.io/
+**Live site:** https://serial-scaling.konpat.me/
 
 ## Structure
 
@@ -37,3 +37,7 @@ python3 -m http.server 8000
   ([arXiv:2409.18959](https://arxiv.org/abs/2409.18959)).
 - Body typeface: [Fraunces](https://fonts.google.com/specimen/Fraunces),
   self-hosted, SIL OFL.
+
+## Hosting
+
+The public website is hosted by GitHub Pages from the `main` branch, repository root, in `konpatp/serial-scaling-hypothesis`. The custom domain is `serial-scaling.konpat.me`. Its DNS CNAME target is `konpatp.github.io` (without a repository path).
